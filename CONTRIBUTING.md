@@ -18,4 +18,4 @@ AI-assisted contributions are welcome here, on two conditions:
 - A person must have read every changed line and run the tests before the pull request is
   marked ready for review.
 
-Do not put AI disclosure in commit trailers; the pull request description is the place.
+Put AI disclosure in the pull request description, not in commit trailers.
